@@ -9,6 +9,7 @@ CS undergrad at LNMIIT Jaipur. I build full-stack and backend systems, mostly in
 - Overall and weight-class rankings from a single SQL query using window functions
 - DOTS scoring tested against published results, with a script asserting the SQL and TypeScript versions agree
 - Peer co-signing so self-reported lifts have witnesses; the global board admits only co-signed lifters
+- Live with 11 lifters across 2 colleges (LNMIIT, MIT-WPU)
 
 **[Huss Huss Huss](https://github.com/not-Lakshay/huss-huss-huss)**: swing your arms at the webcam and it plays the meme sound · [huzzer.vercel.app](https://huzzer.vercel.app)
 `JavaScript` `MediaPipe Pose` `Web Audio`
