@@ -1,43 +1,33 @@
-# Lakshay Bhardwaj
+<a href="https://lakshaybhardwaj.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/banner-phone.svg">
+    <img src="art/banner.svg" width="100%" alt="Lakshay Bhardwaj. I build web apps, search tools and AI agents that show their work.">
+  </picture>
+</a>
 
-CS undergrad at LNMIIT Jaipur. I build full-stack apps and AI search tools, mostly in TypeScript, Python and Postgres.
+<p align="center">
+  Third-year computer science student at LNMIIT Jaipur, open to software internships.<br>
+  <a href="https://lakshaybhardwaj.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/lakshaycse/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:lakshay.link@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/not_lakshay/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/Lakshay_yy"><b>X</b></a>
+</p>
 
-**Portfolio:** [lakshaybhardwaj.vercel.app](https://lakshaybhardwaj.vercel.app)
+<h3 align="center">Pick one and play</h3>
 
-### Projects
+<p align="center">
+  <a href="https://getgymrank.vercel.app"><img src="art/gym-rank.svg" width="412" alt="Gym Rank: lifting boards that are fair at any bodyweight"></a>
+  <a href="https://ask-my-codebase.vercel.app"><img src="art/codebase-intelligence.svg" width="412" alt="Codebase Intelligence: any repo, explained and mapped in 3D"></a>
+  <a href="https://insurance-case-search.onrender.com"><img src="art/insurance-case-search.svg" width="412" alt="Insurance Case Search: has anyone won a case like mine?"></a>
+  <a href="https://website-doctor-wheat.vercel.app"><img src="art/website-doctor.svg" width="412" alt="Website Doctor: an AI agent that finds what broke a site, using MCP"></a>
+  <a href="https://huzzer.vercel.app"><img src="art/huss-huss-huss.svg" width="412" alt="Huss Huss Huss: swing your arms, hear the meme"></a>
+  <a href="https://lakshaybhardwaj.vercel.app"><img src="art/portfolio.svg" width="412" alt="The Multiverse: my portfolio, told by six versions of me"></a>
+</p>
 
-**[Gym Rank](https://github.com/not-Lakshay/gym-rank)**: bodyweight-adjusted lifting leaderboards for college gyms · [getgymrank.vercel.app](https://getgymrank.vercel.app)
-`Next.js 16` `TypeScript` `Postgres (Neon)` `Auth.js` `Tailwind` `Vercel`
-- Overall and weight-class rankings from a single SQL query using window functions
-- DOTS scoring tested against published results, with a script asserting the SQL and TypeScript versions agree
-- Peer co-signing so self-reported lifts have witnesses; the global board admits only co-signed lifters
-- Live with 11 lifters across 2 colleges (LNMIIT, MIT-WPU)
-
-**[Codebase Intelligence](https://github.com/not-Lakshay/ask-my-codebase)**: get any codebase explained, explore it as a 3D map, and ask questions that are answered with the exact lines · [ask-my-codebase.vercel.app](https://ask-my-codebase.vercel.app)
-`Python` `FastAPI` `Postgres (pgvector)` `Tree-sitter` `Ollama` `Three.js`
-- Opens every project with a summary, written for a beginner, a learner or a developer
-- Dependency map and change-impact analysis for Python and JavaScript, with each link marked confirmed or inferred
-- Cutting code at functions instead of fixed windows raised top-5 search hits from 21 to 28 out of 30 test questions
-- Keyword search and reranking were built, measured and dropped as defaults because they made plain-English questions worse
-
-**[Insurance Case Search](https://github.com/not-Lakshay/insurance-case-search)**: describe a denied health insurance claim and find similar real cases, who won, and why · [insurance-case-search.onrender.com](https://insurance-case-search.onrender.com)
-`Python` `FastAPI` `SQLite FTS5` `Embeddings` `Reranking` `PyTorch`
-- Searches about 42,600 published decisions from California's independent medical reviews
-- AI summaries can only point to numbered sentences, and the app looks up the quotes, so quotes can't be invented
-- Fine-tuned the embedding model on 30,000 cases: relevant results in the top 5 rose from 54.9% to 60.8% on clinical wording. Everyday wording showed no clear gain, so the live site still uses the original
-
-**[Huss Huss Huss](https://github.com/not-Lakshay/huss-huss-huss)**: swing your arms at the webcam and it plays the meme sound · [huzzer.vercel.app](https://huzzer.vercel.app)
-`JavaScript` `MediaPipe Pose` `Web Audio`
-- Swing detection measured relative to the body, not the camera frame, so torso twist and drift don't fake swings
-- Tested against twisting, motion blur, clapping and jitter with simulated-movement tests
-
-**[Topic Roulette](https://github.com/not-Lakshay/topic-roulette)**: spin for a topic, talk about it, and get feedback on how it went · [topicwheel.vercel.app](https://topicwheel.vercel.app)
-`Next.js` `TypeScript` `Auth.js` `Postgres (Neon)`
-
-### Stack
-
-TypeScript · JavaScript · Python · C++ · React · Next.js · Node/Express · FastAPI · PostgreSQL · MongoDB · Tailwind CSS · Git
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/lakshaycse/) · [X](https://x.com/Lakshay_yy) · [lakshay.link@gmail.com](mailto:lakshay.link@gmail.com)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/stack-phone.svg">
+    <img src="art/stack.svg" alt="My stack: TypeScript, JavaScript, Python, C++, React, Next.js, Tailwind CSS, Three.js, PostgreSQL, SQLite, Ollama, FastAPI, MCP, Tree-sitter and MediaPipe">
+  </picture>
+</p>
